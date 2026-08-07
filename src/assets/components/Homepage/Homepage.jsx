@@ -4,7 +4,7 @@ import Recentprodcut from '../Recentprodcut/Recentprodcut';
 import Loader from '../Loader/Loader';
 import Relatedproduct from '../Relatedproduct/Relatedproduct';
 import { useQuery } from '@tanstack/react-query';
-import useproducts from '../../Hooks/Useproducts';
+import useproducts from '../../Hooks/useProducts';
 
 export default function Homepage() {
 

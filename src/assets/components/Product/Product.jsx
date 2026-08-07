@@ -2,6 +2,7 @@ import { useQuery } from '@tanstack/react-query';
 import React, { useEffect, useState } from 'react'
 import axios from 'axios';
 import Loader from '../Loader/Loader';
+import Allproduct from '../Allproduct/Allproduct';
 
 export default function Product() {
   const [page, setPage] = useState(1);
