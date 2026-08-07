@@ -1,10 +1,7 @@
 import { useQuery } from '@tanstack/react-query';
-import axios, { all } from 'axios';
 import React, { useEffect, useState } from 'react'
-import Recentprodcut from '../Recentprodcut/Recentprodcut';
+import axios from 'axios';
 import Loader from '../Loader/Loader';
-import useProducts from '../../Hooks/Useproducts';
-import Allproduct from '../Allproduct/Allproduct';
 
 export default function Product() {
   const [page, setPage] = useState(1);
